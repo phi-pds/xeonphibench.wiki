@@ -12,9 +12,8 @@
     - AVX512-BW/DQ/VL
     - AVX512-IFMA/VBMI (?)
 
-
-[Intel Compiler Optimization and Building for KNL (Slides)](https://www.alcf.anl.gov/files/Intel%20Compiler%20Optimization%20and%20Building%20for%20KNL.pdf)
-
-[Intel AVX512 Support on GCC (Slides)](https://gcc.gnu.org/wiki/cauldron2014?action=AttachFile&do=get&target=Cauldron14_AVX-512_Vector_ISA_Kirill_Yukhin_20140711.pdf)
-
-[GCC 6 change note (includes Skylake Xeon AVX512 support)](https://gcc.gnu.org/gcc-6/changes.html)
+# Links to Related Online Documents
+* [How to Detect KNL Instruction Support](https://software.intel.com/en-us/articles/how-to-detect-knl-instruction-support)
+* [Intel Compiler Optimization and Building for KNL (Slides)](https://www.alcf.anl.gov/files/Intel%20Compiler%20Optimization%20and%20Building%20for%20KNL.pdf)
+* [Intel AVX512 Support on GCC (Slides)](https://gcc.gnu.org/wiki/cauldron2014?action=AttachFile&do=get&target=Cauldron14_AVX-512_Vector_ISA_Kirill_Yukhin_20140711.pdf)
+* [GCC 6 change note (includes Skylake Xeon AVX512 support)](https://gcc.gnu.org/gcc-6/changes.html)
